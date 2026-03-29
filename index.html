@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>黃心霓 | 個人數位履歷</title>
+    <style>
+        :root {
+            --bg-color: #f4f4f2;
+            --primary-green: #8e9775;
+            --secondary-blue: #92a9bd;
+            --border-dark: #333333;
+            --text-main: #4a4a4a;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            font-family: "PingFang TC", "Microsoft JhengHei", sans-serif;
+            margin: 0; padding: 0; color: var(--text-main);
+        }
+
+        /* 膠囊型導覽列 */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 8%;
+            align-items: center;
+            position: sticky; top: 0; z-index: 100;
+            background: rgba(244, 244, 242, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid var(--border-dark);
+        }
+
+        .nav-item {
+            border: 2px solid var(--border-dark);
+            padding: 8px 20px;
+            border-radius: 30px;
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .nav-item:hover, .active {
+            background-color: var(--primary-green);
+            color: white;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        /* 老師範例的 Bento Box 排版 */
+        .section-box {
+            background: white;
+            border: 2px solid var(--border-dark);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 6px 6px 0px var(--border-dark);
+        }
+
+        h1 { font-size: 2.5rem; margin: 0; color: var(--border-dark); }
+        h2 { border-bottom: 2px solid #eee; padding-bottom: 10px; margin-bottom: 20px; color: var(--primary-green); }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .card {
+            border: 2px solid var(--border-dark);
+            border-radius: 15px;
+            padding: 20px;
+            transition: 0.3s;
+        }
+
+        .card:hover { transform: translate(-4px, -4px); box-shadow: 4px 4px 0px var(--primary-green); }
+
+        .tag-group { display: flex; flex-wrap: wrap; gap: 10px; }
+        .tag {
+            border: 1px solid var(--border-dark);
+            padding: 5px 15px;
+            border-radius: 5px;
+            background: white;
+            font-size: 14px;
+        }
+
+        .btn {
+            display: block;
+            background: var(--secondary-blue);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            border-radius: 10px;
+            text-decoration: none;
+            margin-top: 15px;
+            font-weight: bold;
+            border: 2px solid var(--border-dark);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-item" style="background: var(--secondary-blue); color: white;">HUANG XIN NI</div>
+        <div style="display: flex; gap: 10px;">
+            <a href="#about" class="nav-item">簡介</a>
+            <a href="#projects" class="nav-item">專案</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="section-box" id="about">
+            <h1>黃心霓</h1>
+            <p style="font-size: 1.2rem; color: #666;">屏東科技大學 工業管理系 | 預備研究生</p>
+            <p>具備穩定、具責任感與自我要求的特質。擅長將物聯網技術應用於流程改善，期望在智慧製造與系統整合領域持續深耕。</p>
+        </div>
+
+        <div class="section-box" id="projects">
+            <h2>核心專案與發表</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>智慧衣架系統</h3>
+                    <p>實作感測器收集、Python 邏輯判斷與 MySQL 資料傳輸。</p>
+                    <a href="#" class="btn">專案細節</a>
+                </div>
+                <div class="card">
+                    <h3>研討會論文</h3>
+                    <p>2025 永續發展管理研討會：「物聯網技術之智慧衣架設計與應用」。</p>
+                    <a href="#" class="btn" style="background: var(--primary-green);">閱讀論文</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-box">
+            <h2>技能工具與證照</h2>
+            <p><strong>技術工具：</strong></p>
+            <div class="tag-group">
+                <span class="tag">Python</span><span class="tag">MySQL</span><span class="tag">Arduino</span>
+                <span class="tag">AutoCAD</span><span class="tag">Excel</span><span class="tag">Access</span>
+            </div>
+            <p style="margin-top: 20px;"><strong>專業證照：</strong></p>
+            <ul>
+                <li>生產與作業管理技術師證照</li>
+                <li>工業工程師證照－工程經濟</li>
+                <li>TQC Access 2016 認證</li>
+                <li>AutoCAD 國際認證</li>
+                <li>TOEIC 540</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 40px; color: #888; font-size: 0.8rem;">
+        © 2026 黃心霓 - 個人數位履歷練習
+    </footer>
+
+</body>
+</html>
